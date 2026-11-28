@@ -57,6 +57,7 @@ rust_library {
     host_supported: true,
     vendor_available: true,
     product_available: true,
+    recovery_available: true,
     apex_available: [
         "//apex_available:anyapex",
         "//apex_available:platform",
@@ -84,6 +85,7 @@ cc_library_static {
     host_supported: true,
     vendor_available: true,
     product_available: true,
+    recovery_available: true,
     apex_available: [
         "//apex_available:anyapex",
         "//apex_available:platform",
